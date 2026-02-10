@@ -1,4 +1,4 @@
-# RESTful API Assignment – Student ID: 26622
+# RESTful API Assignment – Student ID: 27292
 
 ## Overview
 This repository contains multiple Spring Boot RESTful API projects developed as part of a REST API assignment.  
@@ -25,7 +25,7 @@ Each question is implemented as an independent Spring Boot project:
 - question4-ecommerce-product-api
 - question5-task-api
 - question6-bonus-user-api
-- Rest API Assignment - 26622 (Postman collection)
+- Rest API Assignment - 27292 (Postman collection)
 
 
 Each project contains:
@@ -130,7 +130,7 @@ Implemented a user profile management API with custom response handling.
 ## Testing
 - All APIs were tested using **Postman**
 - A complete Postman collection is included in the folder:
-Rest API Assignment - 26622
+Rest API Assignment - 27292
 - The collection contains requests for **all endpoints in all projects**
 
 ---
@@ -147,7 +147,7 @@ http://localhost:8080
 
 ## Git Branch
 All work is pushed to the following branch:
-restFull_api_26622
+restFull_api_27292
 
 
 ---
